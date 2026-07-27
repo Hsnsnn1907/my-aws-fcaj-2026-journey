@@ -25,14 +25,14 @@ chapter = false
 
 **Internship Duration:** From 15/06/2026 to 14/08/2026
 
-![Your profile picture](/images/avata.jpg)
+![Your profile picture](./images/avata.jpg)
 
 ## Report Content
 
-1. [Worklog](/1-worklog)
-2. [Proposal](/2-proposal)
-3. [BlogsPosted](/3-blogsposted)
-4. [Events Participated](/4-eventparticipated)
-5. [Workshop](/5-workshop)
-6. [Self-evaluation](/6-self-evaluation)
-7. [Sharing and Feedback](/7-feedback)
+1. [Worklog](./1-worklog)
+2. [Proposal](./2-proposal)
+3. [BlogsPosted](./3-blogsposted)
+4. [Events Participated](./4-eventparticipated)
+5. [Workshop](./5-workshop)
+6. [Self-evaluation](./6-self-evaluation)
+7. [Sharing and Feedback](./7-feedback)

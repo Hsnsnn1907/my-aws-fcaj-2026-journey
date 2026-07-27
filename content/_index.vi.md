@@ -25,14 +25,14 @@ chapter = false
 
 **Thời gian thực tập:** Từ 15/06/2026 đến 14/08/2026
 
-![Your profile picture](/images/avata.jpg)
+![Your profile picture](./images/avata.jpg)
 
 ## Nội dung báo cáo
 
-1. [Worklog](/vi/1-worklog)
-2. [Proposal](/vi/2-proposal)
-3. [BlogsPosted](/vi/3-blogsposted)
-4. [Events Participated](/vi/4-eventparticipated)
-5. [Workshop](/vi/5-workshop)
-6. [Self-evaluation](/vi/6-self-evaluation)
-7. [Sharing and Feedback](/vi/7-feedback)
+1. [Worklog](./1-worklog)
+2. [Proposal](./2-proposal)
+3. [BlogsPosted](./3-blogsposted)
+4. [Events Participated](./4-eventparticipated)
+5. [Workshop](./5-workshop)
+6. [Self-evaluation](./6-self-evaluation)
+7. [Sharing and Feedback](./7-feedback)
