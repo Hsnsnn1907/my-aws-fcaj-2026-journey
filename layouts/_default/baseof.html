@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="{{ .Site.Language.Lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if .Title }}{{ .Title }} | {{ end }}{{ .Site.Title }}</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #0f172a; color: #e2e8f0; }
+    a { color: #38bdf8; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    header, main, footer { max-width: 960px; margin: 0 auto; padding: 16px; }
+    nav ul { list-style: none; padding: 0; display: flex; gap: 12px; flex-wrap: wrap; }
+    article { background: #111827; border: 1px solid #334155; padding: 16px; border-radius: 8px; margin-bottom: 16px; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #334155; padding: 8px; text-align: left; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1><a href="{{ .Site.Home.RelPermalink }}">{{ .Site.Title }}</a></h1>
+    <nav>
+      <ul>
+        {{ range .Site.Home.Sections.ByWeight }}
+          <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+        {{ end }}
+      </ul>
+    </nav>
+  </header>
+  <main>
+    {{ block "main" . }}{{ end }}
+  </main>
+  <footer>
+    <p>Generated with Hugo</p>
+  </footer>
+</body>
+</html>

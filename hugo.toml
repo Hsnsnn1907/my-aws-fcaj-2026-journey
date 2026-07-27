@@ -1,0 +1,15 @@
+baseURL = 'https://Hsnsnn1907.github.io/my-aws-fcaj-2026-journey/'
+title = 'AWS FCAJ 2026 Journey'
+defaultContentLanguage = 'en'
+defaultContentLanguageInSubdir = false
+disableKinds = ['taxonomy', 'term']
+
+[languages]
+  [languages.en]
+    label = 'English'
+    locale = 'en-US'
+    weight = 1
+  [languages.vi]
+    label = 'Tiếng Việt'
+    locale = 'vi-VN'
+    weight = 2
