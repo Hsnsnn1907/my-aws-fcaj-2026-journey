@@ -30,6 +30,11 @@ Blog này chia sẻ kinh nghiệm thực tế khi xây dựng pipeline CI/CD cho
   - Bug TCP Wait: Validate Database qua entrypoint shell `while ! nc -z db 5432; do sleep 0.5; done` chứ không đặt chặn trong `Dockerfile`.
 - Mẹo sử dụng flag `--progress=plain` và `docker run --rm -it $IMAGE_ID sh` để debug.
 
+**Bài học rút ra**
+Điều quan trọng nhất là đừng cố review code thay thế việc chạy thật. 4 bug khác nhau chỉ lộ diện sau khi trigger CodeBuild lần đầu ở tuần 10. Luôn chạy thật càng sớm càng tốt. Tận dụng Docker layer cache để debug sửa từ 15 phút xuống 1 phút... 
+
+![Hình minh hoạ Blog 1](/images/blog_1.png)
+
 ## Blog 2: Tối ưu chi phí & tăng tốc Docker image với multi-stage build
 
 **Giới thiệu**

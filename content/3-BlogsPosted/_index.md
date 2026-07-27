@@ -30,6 +30,11 @@ This blog shares practical experience building the CI/CD pipeline for the VideoP
   - **Docker Entrypoints vs Dockerfile RUN:** A TCP wait must happen in `entrypoint.sh` using `nc -z db 5432`, not blindly within `Dockerfile RUN`.
 - Docker Layer Cache usage allows fixing quick steps iteratively in 1-2 minutes instead of 10-15 minute full rebuilds. Use `--progress=plain` and `docker run --rm -it $IMAGE_ID sh` to visually debug containers.
 
+**Lessons learned** 
+Never substitute live test pipelines with mere code review. 4 distinct bugs only surfaced during actual CodeBuild triggers at week 10. Run early and run often using local Layer Caches to cut 15 minute iterations into 1. Replicating the Jenkins deployment setup effectively in AWS-native tooling offers immense flexibility.
+
+![Blog 1 Illustration](/images/blog_1.png)
+
 ## Blog 2: Optimizing cost & Docker image speed with multi-stage build
 
 **Introduction**

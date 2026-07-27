@@ -3,10 +3,4 @@
     <h2>{{ .Title }}</h2>
     {{ .Content }}
   </article>
-  {{ range .Site.Home.Sections.ByWeight }}
-    <article>
-      <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
-      {{ .Summary }}
-    </article>
-  {{ end }}
 {{ end }}
