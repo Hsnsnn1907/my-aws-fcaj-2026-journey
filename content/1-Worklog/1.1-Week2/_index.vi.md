@@ -1,7 +1,7 @@
 +++
 title = "Worklog Tuần 2"
-date = 2026-05-16
-weight = 1
+date = 2026-05-22
+weight = 2
 chapter = false
 pre = "<b>1.1.</b>"
 +++
@@ -16,9 +16,8 @@ pre = "<b>1.1.</b>"
 
 | Ngày | Công việc | Bắt đầu | Hoàn thành |
 |---|---|---|---|
-| Thứ Ba | Orientation, nội quy, onboarding chương trình | 12/05/2026 | 12/05/2026 |
-| Thứ Tư | Nền tảng AWS (compute, storage, networking, database) | 13/05/2026 | 13/05/2026 |
-| Thứ Năm | Setup account AWS và cấu hình CLI | 14/05/2026 | 14/05/2026 |
-| Thứ Sáu | Thực hành `sts`, `s3`, `ec2 describe` | 15/05/2026 | 15/05/2026 |
-| Thứ Bảy | Quiz Cloud Practitioner module 1-2 | 16/05/2026 | 16/05/2026 |
-
+| Thứ Hai | Orientation, nội quy, onboarding chương trình | 18/05/2026 | 18/05/2026 |
+| Thứ Ba | Nền tảng AWS (compute, storage, networking, database) | 19/05/2026 | 19/05/2026 |
+| Thứ Tư | Setup account AWS và cấu hình CLI | 20/05/2026 | 20/05/2026 |
+| Thứ Năm | Thực hành `sts`, `s3`, `ec2 describe` | 21/05/2026 | 21/05/2026 |
+| Thứ Sáu | Quiz Cloud Practitioner module 1-2 | 22/05/2026 | 22/05/2026 |

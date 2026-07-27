@@ -1,7 +1,7 @@
 +++
 title = "Week 10 Worklog"
 date = 2026-07-17
-weight = 9
+weight = 10
 chapter = false
 pre = "<b>1.9.</b>"
 +++
