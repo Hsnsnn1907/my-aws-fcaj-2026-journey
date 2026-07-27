@@ -9,7 +9,7 @@
     a { color: #38bdf8; text-decoration: none; }
     a:hover { text-decoration: underline; }
     header, main, footer { max-width: 960px; margin: 0 auto; padding: 16px; overflow: hidden; }
-    nav ul { list-style: none; padding: 0; display: flex; gap: 12px; flex-wrap: wrap; }
+    nav ul { list-style: none; padding: 0; display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
     article { background: #111827; border: 1px solid #334155; padding: 16px; border-radius: 8px; margin-bottom: 16px; max-width: 100%; }
     table { border-collapse: collapse; width: 100%; display: block; overflow-x: auto; white-space: nowrap; }
     th, td { border: 1px solid #334155; padding: 8px; text-align: left; }
@@ -35,6 +35,19 @@
     }
     
     img { max-width: 100%; height: auto; }
+
+    /* Language Switcher Styling */
+    .lang-switcher {
+      margin-left: auto; /* Pushes to the right */
+      display: flex;
+      gap: 8px;
+      background: #1e293b;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+    .lang-switcher a { color: #e2e8f0; }
+    .lang-switcher a.active { color: #38bdf8; pointer-events: none; }
   </style>
 </head>
 <body>
@@ -45,6 +58,26 @@
         {{ range .Site.Home.Sections.ByWeight }}
           <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
         {{ end }}
+        
+        <!-- Language Switcher -->
+        <li class="lang-switcher">
+          {{ if .IsTranslated }}
+            {{ range .Translations }}
+              <a href="{{ .RelPermalink }}">{{ .Language.Label }}</a> 
+            {{ end }}
+            | <a class="active" href="{{ .RelPermalink }}">{{ .Site.Language.Label }}</a>
+          {{ else }}
+            <!-- Fallback if current page not explicitly mapped yet, link to home -->
+            {{ range .Site.Languages }}
+              {{ if eq . $.Site.Language }}
+                <a class="active" href="#">{{ .Label }}</a>
+              {{ else }}
+                 <!-- Try to link to the other language homepage -->
+                | <a href="/my-aws-fcaj-2026-journey{{ if eq .Lang "vi" }}/vi{{ end }}">{{ .Label }}</a>
+              {{ end }}
+            {{ end }}
+          {{ end }}
+        </li>
       </ul>
     </nav>
   </header>
