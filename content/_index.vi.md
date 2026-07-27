@@ -25,7 +25,7 @@ chapter = false
 
 **Thời gian thực tập:** Từ 15/06/2026 đến 14/08/2026
 
-![Your profile picture](/images/profile.png)
+![Your profile picture](/Photos/avatar.jpg)
 
 ## Nội dung báo cáo
 
