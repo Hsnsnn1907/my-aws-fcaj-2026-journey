@@ -16,9 +16,9 @@ Workshop này mô tả quá trình chuyển từ deploy thủ công sang luồng
 
 ## 2) Tổng quan kiến trúc
 
-![Sơ đồ kiến trúc](/images/workshop/architecture-overview.svg)
+![Sơ đồ kiến trúc](../images/workshop/architecture-overview.svg)
 
-![Sơ đồ CI/CD](/images/workshop/cicd-flow.svg)
+![Sơ đồ CI/CD](../images/workshop/cicd-flow.svg)
 
 ### Các dịch vụ AWS chính
 
@@ -82,8 +82,8 @@ exec "$@"
 
 ## 5) Hình ảnh minh họa
 
-- Sơ đồ kiến trúc: `/static/images/workshop/architecture-overview.svg`
-- Sơ đồ pipeline CI/CD: `/static/images/workshop/cicd-flow.svg`
+- Sơ đồ kiến trúc: `../images/workshop/architecture-overview.svg`
+- Sơ đồ pipeline CI/CD: `../images/workshop/cicd-flow.svg`
 
 ## 6) File đính kèm
 

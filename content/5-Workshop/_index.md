@@ -16,9 +16,9 @@ This workshop documents how the project moved from manual deployment to an AWS-n
 
 ## 2) Architecture overview
 
-![Architecture overview](/images/workshop/architecture-overview.svg)
+![Architecture overview](../images/workshop/architecture-overview.svg)
 
-![CI/CD flow](/images/workshop/cicd-flow.svg)
+![CI/CD flow](../images/workshop/cicd-flow.svg)
 
 ### Core AWS services used
 
@@ -82,8 +82,8 @@ exec "$@"
 
 ## 5) Illustrative images
 
-- Architecture overview: `/static/images/workshop/architecture-overview.svg`
-- CI/CD pipeline map: `/static/images/workshop/cicd-flow.svg`
+- Architecture overview: `../images/workshop/architecture-overview.svg`
+- CI/CD pipeline map: `../images/workshop/cicd-flow.svg`
 
 ## 6) File attachments
 
