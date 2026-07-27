@@ -1,19 +1,38 @@
 +++
-title = "Internship Report"
+title = "Home"
 date = 2026-07-27
 weight = 1
 chapter = false
 +++
 
-# AWS FCAJ 2026 Internship Report
+**Full Name:** Ho Ba Khang
 
-This website publishes my FCAJ internship report in bilingual format (English and Vietnamese), including:
+**Phone Number:** 0985009995
 
-- Weekly worklogs
-- Project proposal
-- Published blogs
-- Events participated
-- Workshop materials
-- Self-evaluation
-- Sharing and feedback
+**Email:** [hobakhang05@gmail.com](mailto:hobakhang05@gmail.com)
 
+**Student ID:** 2352467
+
+**University:** Ho Chi Minh City University of Technology
+
+**Major:** Computer Science
+
+**Class:** CN23KHM1
+
+**Internship Company:** Amazon Web Services Viet Nam Company Limited
+
+**Internship Position:** Workforce Bootcamp - First Cloud AI Journey
+
+**Internship Duration:** From 18/05/2026 to 31/07/2026
+
+![Your profile picture](/images/profile.png)
+
+## Report Content
+
+1. [Worklog](/1-worklog)
+2. [Proposal](/2-proposal)
+3. [BlogsPosted](/3-blogsposted)
+4. [Events Participated](/4-eventparticipated)
+5. [Workshop](/5-workshop)
+6. [Self-evaluation](/6-self-evaluation)
+7. [Sharing and Feedback](/7-feedback)
