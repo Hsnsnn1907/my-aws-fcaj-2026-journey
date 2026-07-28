@@ -25,7 +25,7 @@ chapter = false
 
 **Internship Duration:** From 15/06/2026 to 14/08/2026
 
-![Your profile picture](./images/avata.jpg)
+![Your profile picture](images/avata.jpg)
 
 ## Report Content
 
@@ -36,3 +36,7 @@ chapter = false
 5. [Workshop](./5-workshop)
 6. [Self-evaluation](./6-self-evaluation)
 7. [Sharing and Feedback](./7-feedback)
+
+## Links
+- **GitHub:** [https://github.com/Hsnsnn1907](https://github.com/Hsnsnn1907)
+- **Live Project:** [https://first-deploy-project.vercel.app/](https://first-deploy-project.vercel.app/)

@@ -18,7 +18,7 @@ pre = "<b>1.9.</b>"
 
   Attached IAM roles `AmazonEC2ContainerRegistryPowerUser` + `AmazonSSMFullAccess` to both CodeBuild service roles.
 
-- **Monday (continued):** SSH'd into EC2 `i-06103154eb1ccc8e8` to bootstrap (ran `ec2-bootstrap.sh`). Discovered `sudo $USER` bug carried over from Week 9; manually fixed with `sudo usermod -aG docker ubuntu` + `newgrp docker`.
+- **Monday (continued):** SSH'd into EC2 `i-037a4cd636a68eb7e` to bootstrap (ran `ec2-bootstrap.sh`). Discovered `sudo $USER` bug carried over from Week 9; manually fixed with `sudo usermod -aG docker ubuntu` + `newgrp docker`.
 
 - **Monday evening:** Triggered the first build for `build-search-service` — failed at step 14 (`COPY docker-entrypoint.sh` not found). Root cause: `search_service/.dockerignore` line 51 had pattern `docker-entrypoint.sh` (without `/` prefix) which matched the correct file too. Fix: removed that line from `search_service/.dockerignore`. → commit `f16d5ea`, pushed.
 

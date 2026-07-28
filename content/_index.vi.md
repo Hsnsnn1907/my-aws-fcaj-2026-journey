@@ -25,7 +25,7 @@ chapter = false
 
 **Thời gian thực tập:** Từ 15/06/2026 đến 14/08/2026
 
-![Your profile picture](./images/avata.jpg)
+![Your profile picture](../images/avata.jpg)
 
 ## Nội dung báo cáo
 
@@ -36,3 +36,7 @@ chapter = false
 5. [Workshop](./5-workshop)
 6. [Self-evaluation](./6-self-evaluation)
 7. [Sharing and Feedback](./7-feedback)
+
+## Liên kết
+- **GitHub:** [https://github.com/Hsnsnn1907](https://github.com/Hsnsnn1907)
+- **Dự án thực tế:** [https://first-deploy-project.vercel.app/](https://first-deploy-project.vercel.app/)

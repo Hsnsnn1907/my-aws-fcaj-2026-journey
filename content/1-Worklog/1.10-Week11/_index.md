@@ -10,7 +10,7 @@ pre = "<b>1.10.</b>"
 
 ### Completed Tasks
 
-- **SSH into EC2** `i-06103154eb1ccc8e8`, verified:
+- **SSH into EC2** `i-037a4cd636a68eb7e`, verified:
   - `docker ps` showed 2 containers `api-service` + `search-service` + 4 infrastructure containers (postgres, redis, qdrant, rabbitmq) running successfully.
   - `curl http://localhost:3000/graphql` returned a valid GraphQL response.
   - `curl http://localhost:8000/health` returned `{"status":"ok"}` (search_service FastAPI).

@@ -10,7 +10,7 @@ pre = "<b>1.10.</b>"
 
 ### Công việc đã làm
 
-- **SSH vào EC2** `i-06103154eb1ccc8e8`, verify:
+- **SSH vào EC2** `i-037a4cd636a68eb7e`, verify:
   - `docker ps` thấy 2 container `api-service` + `search-service` + 4 infra containers (postgres, redis, qdrant, rabbitmq) đang chạy.
   - `curl http://localhost:3000/graphql` trả response GraphQL hợp lệ.
   - `curl http://localhost:8000/health` trả `{"status":"ok"}` (search_service FastAPI).

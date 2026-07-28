@@ -33,7 +33,7 @@ Blog này chia sẻ kinh nghiệm thực tế khi xây dựng pipeline CI/CD cho
 **Bài học rút ra**
 Điều quan trọng nhất là đừng cố review code thay thế việc chạy thật. 4 bug khác nhau chỉ lộ diện sau khi trigger CodeBuild lần đầu ở tuần 10. Luôn chạy thật càng sớm càng tốt. Tận dụng Docker layer cache để debug sửa từ 15 phút xuống 1 phút... 
 
-![Hình minh hoạ Blog 1](/images/blog_1.png)
+![Hình minh hoạ Blog 1](../../images/blog_1.png)
 
 ## Blog 2: Tối ưu chi phí & tăng tốc Docker image với multi-stage build
 

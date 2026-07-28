@@ -18,7 +18,7 @@ pre = "<b>1.9.</b>"
 
   Attach IAM role `AmazonEC2ContainerRegistryPowerUser` + `AmazonSSMFullAccess` cho 2 CodeBuild service roles.
 
-- **Thứ 2 (tiếp):** SSH EC2 `i-06103154eb1ccc8e8` để bootstrap (chạy `ec2-bootstrap.sh`). Phát hiện bug `sudo $USER` đã được viết từ tuần 9, fix thủ công bằng `sudo usermod -aG docker ubuntu` + `newgrp docker`.
+- **Thứ 2 (tiếp):** SSH EC2 `i-037a4cd636a68eb7e` để bootstrap (chạy `ec2-bootstrap.sh`). Phát hiện bug `sudo $USER` đã được viết từ tuần 9, fix thủ công bằng `sudo usermod -aG docker ubuntu` + `newgrp docker`.
 
 - **Thứ 2 tối:** Trigger lần build đầu cho `build-search-service`, fail ở step 14 (`COPY docker-entrypoint.sh` not found). Phân tích: `search_service/.dockerignore` line 51 có pattern `docker-entrypoint.sh` (không có `/` prefix) match cả file đúng. Fix: xóa dòng đó khỏi `search_service/.dockerignore`. → commit `f16d5ea`, push.
 
